@@ -2,7 +2,7 @@
 publishDate: 2026-08-25
 title: Shipment Sentinel — A Multi-Sensor Tamper-Evident Logger for Shipping & Asset Integrity Monitoring
 excerpt: A device built on the MYOSA kit that stays fully offline for the entire journey, logging every shock, drop, tamper, and pressure event a shipment experiences in transit, then hands over a tamper-evident, cryptographically verifiable record once it reaches the receiver.
-image: shipment-sentinel/cover-image.jpeg
+image: cover-image.jpeg
 tags:
 - iot
 - logistics
@@ -61,37 +61,37 @@ The finished device is a sealed, non-modifiable unit: the internal wiring, the m
 
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/components.jpeg" width="400"><br/>
+<img src="./components.jpeg" width="400"><br/>
 <i>System prototyping stage showing the MYOSA core board connected to the multi-sensor stack, external power bank, and SPI microSD logging module.</i>
 </p>
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/enclosure.jpeg" width="400"><br/>
+<img src="./enclosure.jpeg" width="400"><br/>
 <i>Internal hardware assembly showcasing the MYOSA ESP32 motherboard, stackable sensor module stack, microSD logger, and high-capacity 21700 Li-ion battery.</i>
 </p>
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/final-structure.jpeg" width="400"><br/>
+<img src="./final-structure.jpeg" width="400"><br/>
 <i>The final sealed enclosure houses the full sensing stack in a tamper-resistant unit. A precise top aperture leaves the APDS9960 ambient light sensor exposed to detect unauthorized box openings, while an externally accessible push-button allows the recipient to initiate the 2-second hold sequence to activate the onboard WiFi access point for data extraction.</i>
 </p>
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/front-end.jpeg" width="400"><br/>
+<img src="./front-end.jpeg" width="400"><br/>
 <i>Shipment Sentinel desktop ingestion utility displaying the cryptographic chain-of-custody audit log, complete with itemized event timestamps, telemetry metrics, and rolling SHA-256 block hashes.</i>
 </p>
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/time-graph.jpeg" width="400"><br/>
+<img src="./time-graph.jpeg" width="400"><br/>
 <i>Shipment Sentinel desktop app displaying real-time telemetry waveforms, Integrity Score breakdown, and verified SHA-256 hash-chain audit log.</i>
 </p>
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/coc-transit-certificate.jpeg" width="400"><br/>
+<img src="./coc-transit-certificate.jpeg" width="400"><br/>
 <i>Auto-generated Chain-of-Custody Transit Certificate featuring cryptographic verification status, trip passport metadata, incident excursion summary, and printable audit trail.</i>
 </p>
 
 <p align="center">
-<img src="/assets/images/shipment-sentinel/oled.jpeg" width="400"><br/>
+<img src="./oled.jpeg" width="400"><br/>
 <i>0.96-inch OLED display module used during prototyping and testing to display real-time trip summaries, incident counts, and live integrity scores.</i>
 </p>
 
