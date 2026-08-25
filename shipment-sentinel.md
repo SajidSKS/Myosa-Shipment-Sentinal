@@ -11,6 +11,10 @@ tags:
 
 > A fully offline shipment logger that proves exactly how a package was handled in transit, and hands over a tamper-evident record the moment it's delivered.
 
+<p align="center">
+<img src="./cover-image.jpeg" width="600">
+</p>
+
 ---
 
 ## Acknowledgements
